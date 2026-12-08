@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="The Boba Lab" />
+    <meta property="og:description" content="At The Boba Lab, every sip is a perfect experiment. Find happiness in every one of our boba pearls." />
+    <meta property="og:image" content="https://i.imgur.com/mO5MYnv.png" />
+    <meta property="og:image:secure_url" content="https://i.imgur.com/mO5MYnv.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://chandrarst.github.io/TheBobaLab/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="The Boba Lab" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Boba Lab" />
+    <meta name="twitter:description" content="At The Boba Lab, every sip is a perfect experiment. Find happiness in every one of our boba pearls." />
+    <meta name="twitter:image" content="https://i.imgur.com/mO5MYnv.png" />
+    <meta name="theme-color" content="#6A4E39" />
+    <meta name="author" content="The Boba Lab Team" />
+    <meta name="keywords" content="boba, bubble tea, milk tea, the boba lab, trendy drinks" />
+    <title>Order - The Boba Lab</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KFVXYQESC0"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-KFVXYQESC0');
+    </script>
+</head>
+
+<body class="order-page">
+    <div id="loading-screen" role="status" aria-live="polite">
+        <div class="loading-content">
+            <div class="loading-logo" aria-hidden="true">
+                <img src="assets/images/logo-text.webp" alt="" loading="eager">
+                <span>The Boba Lab</span>
+            </div>
+            <div class="loading-animation" aria-hidden="true">
+                <span class="bubble"></span>
+                <span class="bubble"></span>
+                <span class="bubble"></span>
+            </div>
+            <div class="loading-bar" role="presentation">
+                <span class="loading-bar-fill"></span>
+            </div>
+            <p class="loading-text"><span class="loading-status">0%</span> Getting your experience ready…</p>
+        </div>
+    </div>
+    <noscript>
+        <style>
+            #loading-screen { display: none !important; }
+        </style>
+    </noscript>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand" aria-label="The Boba Lab home">
+                <img src="assets/images/logo.webp" alt="The Boba Lab logo" class="brand-logo">
+                <span class="brand-text">
+                    <span class="brand-name">The Boba Lab</span>
+                    <span class="brand-tagline">Lab Crafted Bubble Tea</span>
+                </span>
+            </a>
+            <nav class="main-nav" id="primary-navigation" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="order.html">Order</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+                <span class="sr-only">Open navigation</span>
+                <span class="nav-toggle-line"></span>
+                <span class="nav-toggle-line"></span>
+                <span class="nav-toggle-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="order-main">
+        <div class="order-layout">
+            <section class="menu-panel">
+                <div class="menu-header">
+                    <h1>Make Your Own Boba</h1>
+                    <p>Choose your tea, sweetness, and toppings.</p>
+                </div>
+                <div class="menu-toolbar">
+                    <div class="search-box">
+                        <input type="search" name="search" id="search" placeholder="Search for your favourite drink…" aria-label="Search the menu">
+                    </div>
+                    <div class="menu-tags" role="group" aria-label="Filter drinks">
+                        <button type="button" class="tag active" aria-pressed="true" data-filter="all">All</button>
+                        <button type="button" class="tag" aria-pressed="false" data-filter="signature">Signature</button>
+                        <button type="button" class="tag" aria-pressed="false" data-filter="seasonal">Seasonal</button>
+                        <button type="button" class="tag" aria-pressed="false" data-filter="coffee">Coffee Series</button>
+                        <button type="button" class="tag" aria-pressed="false" data-filter="tea">Tea Based</button>
+                    </div>
+                </div>
+                <div class="menu-grid">
+                    <article class="menu-card" data-id="brown-sugar" data-name="Brown Sugar Milk" data-price="28000" data-tags="signature,classic" data-ice-options="Normal Ice|Less Ice|No Ice" data-sweetness-options="Normal Sugar|Less Sugar|Half Sugar" data-topping-options="No Topping|Extra Boba|Cheese Foam|Grass Jelly" data-default-ice="Normal Ice" data-default-sweetness="Normal Sugar" data-default-topping="No Topping" style="--delay: .35s;">
+                        <div class="menu-image">
+                            <img src="assets/images/brown-sugar.webp" alt="Brown Sugar Milk">
+                            <span class="menu-badge bestseller">Best Seller</span>
+                        </div>
+                        <div class="menu-info">
+                            <div class="menu-info-header">
+                                <h3>Brown Sugar Milk</h3>
+                                <span class="menu-volume">500 ml</span>
+                            </div>
+                            <p>Creamy fresh milk with brown sugar syrup, slow-cooked to a perfect caramel.</p>
+                            <div class="menu-flags" data-taglist></div>
+                            <div class="menu-attributes" aria-label="Available customisation">
+                            </div>
+                            <div class="menu-meta">
+                                <div class="menu-price">
+                                    <span>From</span>
+                                    <strong data-price-display>Rp 28.000</strong>
+                                </div>
+                                <button type="button" class="add-btn">Customise &amp; Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-id="matcha-lover" data-name="Matcha Lover" data-price="30000" data-tags="signature,tea" data-ice-options="Normal Ice|Less Ice|No Ice" data-sweetness-options="Normal Sugar|Less Sugar|Half Sugar" data-topping-options="No Topping|Extra Boba|Cheese Foam|Red Bean" data-default-ice="Normal Ice" data-default-sweetness="Normal Sugar" data-default-topping="No Topping" style="--delay: .4s;">
+                        <div class="menu-image">
+                            <img src="assets/images/matcha.webp" alt="Matcha Lover">
+                            <span class="menu-badge">New</span>
+                        </div>
+                        <div class="menu-info">
+                            <div class="menu-info-header">
+                                <h3>Matcha Lover</h3>
+                                <span class="menu-volume">450 ml</span>
+                            </div>
+                            <p>Premium Japanese matcha with fresh milk and chewy boba for extra texture.</p>
+                            <div class="menu-flags" data-taglist></div>
+                            <div class="menu-attributes" aria-label="Available customisation">
+                            </div>
+                            <div class="menu-meta">
+                                <div class="menu-price">
+                                    <span>From</span>
+                                    <strong data-price-display>Rp 30.000</strong>
+                                </div>
+                                <button type="button" class="add-btn">Customise &amp; Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-id="strawberry-cream" data-name="Strawberry Cream" data-price="29000" data-tags="seasonal,fruit" data-ice-options="Normal Ice|Less Ice|No Ice" data-sweetness-options="Normal Sugar|Less Sugar|Half Sugar" data-topping-options="No Topping|Cheese Foam|Strawberry Jelly|Crumble" data-default-ice="Normal Ice" data-default-sweetness="Normal Sugar" data-default-topping="No Topping" style="--delay: .45s;">
+                        <div class="menu-image">
+                            <img src="assets/images/strawberry.webp" alt="Strawberry Cream">
+                        </div>
+                        <div class="menu-info">
+                            <div class="menu-info-header">
+                                <h3>Strawberry Cream</h3>
+                                <span class="menu-volume">450 ml</span>
+                            </div>
+                            <p>Fresh strawberry puree and soft whipped cream for a sweet, refreshing sip.</p>
+                            <div class="menu-flags" data-taglist></div>
+                            <div class="menu-attributes" aria-label="Available customisation">
+                            </div>
+                            <div class="menu-meta">
+                                <div class="menu-price">
+                                    <span>From</span>
+                                    <strong data-price-display>Rp 29.000</strong>
+                                </div>
+                                <button type="button" class="add-btn">Customise &amp; Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-id="green-milk-tea" data-name="Green Milk Tea" data-price="25000" data-tags="tea,classic" data-ice-options="Normal Ice|Less Ice|No Ice" data-sweetness-options="Normal Sugar|Less Sugar|Half Sugar" data-topping-options="No Topping|Crystal Boba|Grass Jelly|Pudding" data-default-ice="Normal Ice" data-default-sweetness="Normal Sugar" data-default-topping="No Topping" style="--delay: .5s;">
+                        <div class="menu-image">
+                            <img src="assets/images/green-milk.webp" alt="Green Milk Tea">
+                        </div>
+                        <div class="menu-info">
+                            <div class="menu-info-header">
+                                <h3>Green Milk Tea</h3>
+                                <span class="menu-volume">500 ml</span>
+                            </div>
+                            <p>Fragrant green tea with creamy milk, made for classic taste lovers.</p>
+                            <div class="menu-flags" data-taglist></div>
+                            <div class="menu-attributes" aria-label="Available customisation">
+                            </div>
+                            <div class="menu-meta">
+                                <div class="menu-price">
+                                    <span>From</span>
+                                    <strong data-price-display>Rp 25.000</strong>
+                                </div>
+                                <button type="button" class="add-btn">Customise &amp; Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-id="caramel-coffee" data-name="Caramel Coffee Boba" data-price="32000" data-tags="coffee,signature" data-ice-options="Normal Ice|Less Ice|No Ice" data-sweetness-options="Normal Sugar|Less Sugar|Half Sugar" data-topping-options="No Topping|Coffee Jelly|Biscoff Crumble|Sea Salt Foam" data-default-ice="Normal Ice" data-default-sweetness="Normal Sugar" data-default-topping="No Topping" style="--delay: .55s;">
+                        <div class="menu-image">
+                            <img src="assets/images/caramel.webp" alt="Caramel Coffee Boba">
+                        </div>
+                        <div class="menu-info">
+                            <div class="menu-info-header">
+                                <h3>Caramel Coffee Boba</h3>
+                                <span class="menu-volume">480 ml</span>
+                            </div>
+                            <p>Bold espresso with caramel sauce and a touch of cream to balance bitter and sweet.</p>
+                            <div class="menu-flags" data-taglist></div>
+                            <div class="menu-attributes" aria-label="Available customisation">
+                            </div>
+                            <div class="menu-meta">
+                                <div class="menu-price">
+                                    <span>From</span>
+                                    <strong data-price-display>Rp 32.000</strong>
+                                </div>
+                                <button type="button" class="add-btn">Customise &amp; Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-id="houjicha-latte" data-name="Houjicha Latte" data-price="31000" data-tags="tea,seasonal" data-ice-options="Normal Ice|Less Ice|No Ice" data-sweetness-options="Normal Sugar|Less Sugar|Half Sugar" data-topping-options="No Topping|Brown Sugar Pearls|Soy Foam|Kinako Powder" data-default-ice="Normal Ice" data-default-sweetness="Normal Sugar" data-default-topping="No Topping" style="--delay: .6s;">
+                        <div class="menu-image">
+                            <img src="assets/images/houjicha.webp" alt="Houjicha Latte">
+                        </div>
+                        <div class="menu-info">
+                            <div class="menu-info-header">
+                                <h3>Houjicha Latte</h3>
+                                <span class="menu-volume">480 ml</span>
+                            </div>
+                            <p>Japanese roasted tea with a smoky aroma, blended smoothly with oat milk.</p>
+                            <div class="menu-flags" data-taglist></div>
+                            <div class="menu-attributes" aria-label="Available customisation">
+                            </div>
+                            <div class="menu-meta">
+                                <div class="menu-price">
+                                    <span>From</span>
+                                    <strong data-price-display>Rp 31.000</strong>
+                                </div>
+                                <button type="button" class="add-btn">Customise &amp; Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-id="mango-sunrise" data-name="Mango Sunrise" data-price="27000" data-tags="seasonal,fruit" data-ice-options="Normal Ice|Less Ice|No Ice" data-sweetness-options="Normal Sugar|Less Sugar|Half Sugar" data-topping-options="No Topping|Popping Boba|Nata de Coco|Aloe Vera" data-default-ice="Normal Ice" data-default-sweetness="Normal Sugar" data-default-topping="No Topping" style="--delay: .65s;">
+                        <div class="menu-image">
+                            <img src="assets/images/mango.webp" alt="Mango Sunrise">
+                        </div>
+                        <div class="menu-info">
+                            <div class="menu-info-header">
+                                <h3>Mango Sunrise</h3>
+                                <span class="menu-volume">450 ml</span>
+                            </div>
+                            <p>Layers of mango puree, jasmine tea, and tropical popping boba to lift your mood.</p>
+                            <div class="menu-flags" data-taglist></div>
+                            <div class="menu-attributes" aria-label="Available customisation">
+                            </div>
+                            <div class="menu-meta">
+                                <div class="menu-price">
+                                    <span>From</span>
+                                    <strong data-price-display>Rp 27.000</strong>
+                                </div>
+                                <button type="button" class="add-btn">Customise &amp; Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-id="lychee-yakult" data-name="Lychee Yakult Fizz" data-price="26000" data-tags="seasonal,tea" data-ice-options="Normal Ice|Less Ice|No Ice" data-sweetness-options="Normal Sugar|Less Sugar|Half Sugar" data-topping-options="No Topping|Lychee Jelly|Basil Seed|Citrus Peel" data-default-ice="Normal Ice" data-default-sweetness="Normal Sugar" data-default-topping="No Topping" style="--delay: .7s;">
+                        <div class="menu-image">
+                            <img src="assets/images/lychee.webp" alt="Lychee Yakult Fizz">
+                        </div>
+                        <div class="menu-info">
+                            <div class="menu-info-header">
+                                <h3>Lychee Yakult Fizz</h3>
+                                <span class="menu-volume">400 ml</span>
+                            </div>
+                            <p>Yakult, fresh lychee, and light soda for a playful sparkling drink.</p>
+                            <div class="menu-flags" data-taglist></div>
+                            <div class="menu-attributes" aria-label="Available customisation">
+                            </div>
+                            <div class="menu-meta">
+                                <div class="menu-price">
+                                    <span>From</span>
+                                    <strong data-price-display>Rp 26.000</strong>
+                                </div>
+                                <button type="button" class="add-btn">Customise &amp; Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-id="taro-velvet" data-name="Taro Velvet" data-price="29000" data-tags="signature,creamy" data-ice-options="Normal Ice|Less Ice|No Ice" data-sweetness-options="Normal Sugar|Less Sugar|Half Sugar" data-topping-options="No Topping|Cheese Foam|Coconut Jelly|Oreo Crumble" data-default-ice="Normal Ice" data-default-sweetness="Normal Sugar" data-default-topping="No Topping" style="--delay: .75s;">
+                        <div class="menu-image">
+                            <img src="assets/images/taro.webp" alt="Taro Velvet">
+                        </div>
+                        <div class="menu-info">
+                            <div class="menu-info-header">
+                                <h3>Taro Velvet</h3>
+                                <span class="menu-volume">500 ml</span>
+                            </div>
+                            <p>Smooth taro cream with extra savoury cheese foam and a vanilla crumble topping.</p>
+                            <div class="menu-flags" data-taglist></div>
+                            <div class="menu-attributes" aria-label="Available customisation">
+                            </div>
+                            <div class="menu-meta">
+                                <div class="menu-price">
+                                    <span>From</span>
+                                    <strong data-price-display>Rp 29.000</strong>
+                                </div>
+                                <button type="button" class="add-btn">Customise &amp; Add</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <p class="menu-empty" hidden>No drinks match your search. Try another category or keyword.</p>
+            </section>
+
+            <aside class="cart-panel" id="cart" aria-label="Order summary">
+                <div class="cart-header">
+                    <h2>Your Cart</h2>
+                    <span class="cart-count">0 items</span>
+                </div>
+                <div class="cart-body">
+                    <ul class="cart-items" aria-live="polite"></ul>
+                    <p class="empty-cart">Your cart is empty. Add your favourite drinks to check out.</p>
+                    <form class="promo-form" novalidate>
+                        <label for="promo-code">Have a promo code?</label>
+                        <div class="promo-input">
+                            <input type="text" id="promo-code" name="promo-code" placeholder="Enter code">
+                            <button type="submit">Apply</button>
+                        </div>
+                        <p class="promo-message" aria-live="polite"></p>
+                    </form>
+                </div>
+                <div class="cart-summary">
+                    <div class="cart-feedback" data-cart-feedback role="status" aria-live="polite" hidden></div>
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span data-subtotal>Rp 0</span>
+                    </div>
+                    <div class="summary-row discount" hidden>
+                        <span>Promo</span>
+                        <span data-discount>-Rp 0</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Delivery fee</span>
+                        <span data-shipping>Rp 0</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span data-total>Rp 0</span>
+                    </div>
+                    <button type="button" class="checkout-btn" disabled>Your cart is empty</button>
+                    <p class="checkout-note">* Delivery takes about 20-30 minutes. You can choose pickup or delivery at checkout.</p>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <a class="mobile-cart-bar" href="#cart" data-mobile-cart hidden>
+        <span data-mobile-cart-count>0 items</span>
+        <strong data-mobile-cart-total>Rp 0</strong>
+        <span class="mobile-cart-action">View cart</span>
+    </a>
+
+    <div id="easterOverlay" class="easteregg-overlay" aria-hidden="true">
+        <div class="easteregg-symbol">!</div>
+    </div>
+
+    <div class="modal customize-modal" id="customize-modal" aria-labelledby="customize-title" role="dialog" aria-modal="true" aria-hidden="true" hidden>
+        <div class="modal-dialog">
+            <button type="button" class="modal-close" data-close-modal aria-label="Close dialog">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            <header class="drink-summary">
+                <img alt="" data-modal-image>
+                <div>
+                    <h3 id="customize-title" data-modal-title>Brown Sugar Milk</h3>
+                    <span class="modal-volume" data-modal-volume></span>
+                    <strong class="modal-base-price" data-modal-price></strong>
+                </div>
+            </header>
+            <div class="modal-content">
+                <p class="drink-description" data-modal-description></p>
+                <div class="modal-options">
+                    <section class="option-group" data-option-section="ice">
+                        <div class="group-header">
+                            <h4>Ice Level</h4>
+                            <span class="group-selection" data-selection-label="ice"></span>
+                        </div>
+                        <div class="option-pills" data-option-group="ice"></div>
+                    </section>
+                    <section class="option-group" data-option-section="sweetness">
+                        <div class="group-header">
+                            <h4>Sweetness</h4>
+                            <span class="group-selection" data-selection-label="sweetness"></span>
+                        </div>
+                        <div class="option-pills" data-option-group="sweetness"></div>
+                    </section>
+                    <section class="option-group" data-option-section="topping">
+                        <div class="group-header">
+                            <h4>Topping</h4>
+                            <span class="group-selection" data-selection-label="topping"></span>
+                        </div>
+                        <div class="option-pills" data-option-group="topping"></div>
+                    </section>
+                </div>
+                <div class="modal-quantity">
+                    <span>Quantity</span>
+                    <div class="quantity-stepper" aria-label="Set quantity">
+                        <button type="button" data-quantity-action="decrease" aria-label="Decrease quantity">−</button>
+                        <span data-quantity-value>1</span>
+                        <button type="button" data-quantity-action="increase" aria-label="Increase quantity">+</button>
+                    </div>
+                </div>
+            </div>
+            <footer class="modal-footer">
+                <div class="modal-total">
+                    <span>Total</span>
+                    <strong data-modal-total>Rp 0</strong>
+                </div>
+                <button type="button" class="btn primary" data-action="add-to-cart">Add to Cart</button>
+            </footer>
+        </div>
+    </div>
+
+    <div class="modal checkout-modal" id="checkout-modal" role="dialog" aria-modal="true" aria-hidden="true" hidden>
+        <div class="modal-dialog">
+            <button type="button" class="modal-close" data-close-modal aria-label="Close dialog">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            <div class="modal-content">
+                <header class="modal-header">
+                    <span class="modal-eyebrow">Order Confirmation</span>
+                    <h3>Checkout</h3>
+                    <p>Check your order before choosing a payment method.</p>
+                </header>
+                <div class="checkout-summary" aria-live="polite">
+                    <ul class="checkout-items" data-checkout-summary></ul>
+                    <p class="checkout-promo" data-checkout-promo hidden></p>
+                    <div class="checkout-totals">
+                        <div class="summary-line">
+                            <span>Subtotal</span>
+                            <span data-checkout-subtotal>Rp 0</span>
+                        </div>
+                        <div class="summary-line" data-checkout-discount-row hidden>
+                            <span>Promo</span>
+                            <span data-checkout-discount>-Rp 0</span>
+                        </div>
+                        <div class="summary-line">
+                            <span>Delivery fee</span>
+                            <span data-checkout-shipping>Rp 0</span>
+                        </div>
+                        <div class="summary-line total">
+                            <span>Total</span>
+                            <span data-checkout-total>Rp 0</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="payment-form">
+                    <fieldset class="payment-methods">
+                        <legend>Choose a payment method</legend>
+                        <label class="payment-option">
+                            <input type="radio" name="payment-method" value="qris" checked>
+                            <span class="option-title">QRIS</span>
+                            <span class="option-desc">Pay instantly by scanning a QR code.</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment-method" value="transfer">
+                            <span class="option-title">BCA bank transfer</span>
+                            <span class="option-desc">Transfer to The Boba Lab's official account.</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment-method" value="cod">
+                            <span class="option-title">COD / Pickup</span>
+                            <span class="option-desc">Pay on delivery or at pickup.</span>
+                        </label>
+                    </fieldset>
+                </form>
+                <div class="payment-details">
+                    <div class="payment-info" data-method="qris">
+                        <div class="payment-preview qris-preview">
+                            <span>QRIS Placeholder</span>
+                        </div>
+                        <p>Scan the QR code with your favourite payment app.</p>
+                    </div>
+                    <div class="payment-info" data-method="transfer" hidden>
+                        <div class="payment-preview bank-preview">
+                            <span class="bank-name">BCA</span>
+                            <strong class="bank-number">123 456 7890</strong>
+                            <span class="bank-owner">Account name: The Boba Lab</span>
+                        </div>
+                        <p>After the transfer, send the payment receipt to our WhatsApp for faster processing.</p>
+                    </div>
+                    <div class="payment-info" data-method="cod" hidden>
+                        <p>Pay when the courier delivers your order or when you pick it up at the outlet.</p>
+                        <ul>
+                            <li>Have the exact amount ready or pay with QRIS on the spot.</li>
+                            <li>For pickup, show your order code to our barista.</li>
+                        </ul>
+                    </div>
+                </div>
+                <footer class="modal-footer">
+                    <button type="button" class="btn ghost" data-close-modal>Cancel</button>
+                    <button type="button" class="btn primary" data-action="confirm-checkout">Confirm Order</button>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal success-modal" id="order-success-modal" role="dialog" aria-modal="true" aria-hidden="true" hidden>
+        <div class="modal-dialog">
+            <button type="button" class="modal-close" data-close-modal aria-label="Close dialog">
+                <span aria-hidden="true">&times;</span>
+            </button>
+            <div class="modal-content">
+                <header class="modal-header">
+                    <span class="modal-eyebrow">Thank You</span>
+                    <h3>Order Placed</h3>
+                    <p>Our team is preparing your drinks.</p>
+                </header>
+                <div class="success-body">
+                    <div class="success-icon" aria-hidden="true">🧋</div>
+                    <ul class="success-summary">
+                        <li>
+                            <span>Order number</span>
+                            <strong data-success-order-id>TBL-000000</strong>
+                        </li>
+                        <li>
+                            <span>Total paid</span>
+                            <strong data-success-total>Rp 0</strong>
+                        </li>
+                        <li>
+                            <span>Payment method</span>
+                            <strong data-success-method>QRIS</strong>
+                        </li>
+                    </ul>
+                    <p class="success-note" data-success-note>We are processing your order.</p>
+                </div>
+                <footer class="modal-footer">
+                    <button type="button" class="btn ghost" data-action="back-to-menu">Back to the Menu</button>
+                    <button type="button" class="btn primary" data-close-modal data-action="close-success">Great, Thanks!</button>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-brand" translate="no">The Boba Lab</p>
+            <nav aria-label="Footer">
+                <ul class="footer-nav">
+                    <li><a href="order.html">Order</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <p class="footer-credit">&copy; 2025 The Boba Lab, a fictional brand. Made by Dhivie Chandra Rustandi (00000089737), Universitas Multimedia Nusantara.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
